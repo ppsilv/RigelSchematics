@@ -12847,6 +12847,16 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 217.17) (xy 228.6 217.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "094687c9-4bfb-4042-9d84-b7e7b62fc703")
+	)
+	(wire
+		(pts
 			(xy 46.99 213.36) (xy 48.26 213.36)
 		)
 		(stroke
@@ -18750,6 +18760,16 @@
 			(justify right bottom)
 		)
 		(uuid "904d74c2-9ce4-47bb-9b82-dbc3ce188ffb")
+	)
+	(label "{slash}VPA"
+		(at 236.22 217.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "90ff0241-c801-4c47-a7bf-acf2c1f7a9de")
 	)
 	(label "{slash}DTACK_PVGA"
 		(at 356.87 119.38 180)
