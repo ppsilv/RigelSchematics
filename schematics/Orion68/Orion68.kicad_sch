@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20250114)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "9.0")
+	(generator_version "10.0")
 	(uuid "c7ab032b-c937-44de-ab42-c91dee57f0a8")
 	(paper "A4")
 	(lib_symbols)
@@ -48,11 +48,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "074a36e0-5c47-4060-89ea-58e8f39133fa")
 		(property "Sheetname" "pds1000_adapter"
 			(at 19.05 137.0834 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -62,6 +64,8 @@
 		)
 		(property "Sheetfile" "pds1000_adapter.kicad_sch"
 			(at 19.05 144.0946 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -90,11 +94,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "1442d4b3-66d6-41f9-bdb6-3593017f1fe0")
 		(property "Sheetname" "Orion68-IOsupport"
 			(at 19.304 102.6664 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -104,6 +110,8 @@
 		)
 		(property "Sheetfile" "io_support.kicad_sch"
 			(at 19.304 108.5346 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -132,11 +140,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "1bdbcacb-159b-4ff3-87ae-5293e1e37caa")
 		(property "Sheetname" "Orion68-CPU_nmos"
 			(at 19.05 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -146,6 +156,8 @@
 		)
 		(property "Sheetfile" "cpu2.kicad_sch"
 			(at 19.05 84.4046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -156,7 +168,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8"
-					(page "6")
+					(page "9")
 				)
 			)
 		)
@@ -174,11 +186,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "34052055-7f61-41f5-bfd1-5ef7d5f89cb6")
 		(property "Sheetname" "Orion-ide_driver"
 			(at 19.05 126.2884 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -188,6 +202,8 @@
 		)
 		(property "Sheetfile" "ide_driver.kicad_sch"
 			(at 19.05 132.6646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -216,11 +232,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "5455728c-12b6-4d1f-a689-04b2dec68816")
 		(property "Sheetname" "Orion68-PSUcontrol"
 			(at 19.05 114.8584 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -230,6 +248,8 @@
 		)
 		(property "Sheetfile" "ide.kicad_sch"
 			(at 19.05 120.7266 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -258,11 +278,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "6c2d668a-a194-44c2-860c-16ce1cfea6c2")
 		(property "Sheetname" "Orion68-VID"
 			(at 19.05 64.6934 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -272,6 +294,8 @@
 		)
 		(property "Sheetfile" "orion68vid.kicad_sch"
 			(at 19.05 71.0696 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -300,11 +324,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "70b7defe-43f8-4fe6-9382-ae901438ae75")
 		(property "Sheetname" "Orion68-MEM"
 			(at 19.05 36.1184 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -314,6 +340,8 @@
 		)
 		(property "Sheetfile" "orion68mem.kicad_sch"
 			(at 19.05 43.7646 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -342,11 +370,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e")
 		(property "Sheetname" "Orion68-serial"
 			(at 19.05 90.7284 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -356,6 +386,8 @@
 		)
 		(property "Sheetfile" "orion68_serial.kicad_sch"
 			(at 19.05 96.4696 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -384,11 +416,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "a3cb64b8-9a58-4dca-a498-ee5e38308bd0")
 		(property "Sheetname" "Orion68-IO"
 			(at 19.685 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -398,6 +432,8 @@
 		)
 		(property "Sheetfile" "orion68io.kicad_sch"
 			(at 19.685 59.0046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -409,6 +445,52 @@
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8"
 					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 19.05 149.86)
+		(size 31.75 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "aee1ee62-5ece-4736-bb9c-3a7c53ffb173")
+		(property "Sheetname" "ne2000"
+			(at 19.05 149.1484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "network2000.kicad_sch"
+			(at 19.05 154.2546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Orion68"
+				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8"
+					(page "12")
 				)
 			)
 		)
@@ -426,11 +508,13 @@
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "d92fcd44-da66-430f-987f-be7edff43e49")
 		(property "Sheetname" "Orion68-CPU_cmos"
 			(at 19.05 22.7834 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -440,6 +524,8 @@
 		)
 		(property "Sheetfile" "orion68cpu2.kicad_sch"
 			(at 19.05 29.7946 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
