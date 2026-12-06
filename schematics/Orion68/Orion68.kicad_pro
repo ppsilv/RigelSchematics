@@ -643,6 +643,14 @@
       "version": 1
     },
     "net_format_name": "",
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "",
     "plot_directory": "",
     "reuse_designators": true,
@@ -662,7 +670,7 @@
         "uuid": "c7ab032b-c937-44de-ab42-c91dee57f0a8"
       }
     ],
-    "used_designators": "U55-56",
+    "used_designators": "#FLG1-2,U55-79,U105A1,U102B1,U101B1,U103A1,#PWR261-324,U102A1,U18_C1-4,RN2-3,J1000_IN1-2,C8,C10-11,C13,C20-23,C25,C27-46,U104A1,CM_1-25,J6,J101B1,U104B1,SW4,SW6,U100B1,J1000_OUT1,LED1,U101A1,U105B1,U103B1,U100A1",
     "variants": []
   },
   "sheets": [
@@ -713,6 +721,10 @@
     [
       "aee1ee62-5ece-4736-bb9c-3a7c53ffb173",
       "ne2000"
+    ],
+    [
+      "a0c34604-538b-45bb-9b27-391c1e065719",
+      "Mem10M"
     ]
   ],
   "text_variables": {},

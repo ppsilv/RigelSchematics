@@ -404,6 +404,52 @@
 		)
 	)
 	(sheet
+		(at 19.05 158.75)
+		(size 31.75 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a0c34604-538b-45bb-9b27-391c1e065719")
+		(property "Sheetname" "Mem10M"
+			(at 19.05 158.0384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mem10M.kicad_sch"
+			(at 19.05 166.9546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Orion68"
+				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 19.685 50.8)
 		(size 31.75 7.62)
 		(exclude_from_sim no)

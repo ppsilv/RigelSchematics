@@ -7127,7 +7127,7 @@
 		)
 		(uuid "9bcd5dff-3332-4a98-9b7c-e46625876a37")
 	)
-	(label "{slash}memwr"
+	(label "r{slash}w"
 		(at 60.96 55.245 0)
 		(effects
 			(font
@@ -7757,7 +7757,7 @@
 		)
 		(uuid "da146f3c-28b7-4a8d-8cb9-269259d9a223")
 	)
-	(label "-5V"
+	(label "+3V3"
 		(at 67.31 106.045 0)
 		(effects
 			(font
@@ -9472,7 +9472,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ee5c8f3-ca34-4a94-a391-fc47a9c442a9")
-		(property "Reference" "J1000_OUT"
+		(property "Reference" "J1000_OUT1"
 			(at 218.694 30.607 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9817,7 +9817,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/074a36e0-5c47-4060-89ea-58e8f39133fa"
-					(reference "J1000_OUT")
+					(reference "J1000_OUT1")
 					(unit 1)
 				)
 			)
@@ -10400,7 +10400,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2a53bf3-da44-4997-ad73-ac2ecdb50825")
-		(property "Reference" "J1000_IN"
+		(property "Reference" "J1000_IN2"
 			(at 48.514 28.067 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10745,7 +10745,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/074a36e0-5c47-4060-89ea-58e8f39133fa"
-					(reference "J1000_IN")
+					(reference "J1000_IN2")
 					(unit 1)
 				)
 			)

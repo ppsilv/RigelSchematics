@@ -23341,7 +23341,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f72cf1be-8df9-40d8-9e5b-425c5ad83621")
-		(property "Reference" "LED"
+		(property "Reference" "LED1"
 			(at 315.595 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23405,7 +23405,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/a3cb64b8-9a58-4dca-a498-ee5e38308bd0"
-					(reference "LED")
+					(reference "LED1")
 					(unit 1)
 				)
 			)

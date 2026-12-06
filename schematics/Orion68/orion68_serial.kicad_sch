@@ -20287,7 +20287,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03130da6-f17a-4f3b-a26a-2653dafc72d8")
-		(property "Reference" "C?"
+		(property "Reference" "C41"
 			(at 283.21 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20350,7 +20350,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "C?")
+					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -20445,7 +20445,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "070baa10-b76a-4b36-9f06-efc7e3bae334")
-		(property "Reference" "U18_C?"
+		(property "Reference" "U18_C1"
 			(at 201.93 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20508,7 +20508,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "U18_C?")
+					(reference "U18_C1")
 					(unit 1)
 				)
 			)
@@ -20525,7 +20525,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08821006-ebb4-4265-a313-771014cf7cb7")
-		(property "Reference" "C?"
+		(property "Reference" "C42"
 			(at 283.21 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20588,7 +20588,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "C?")
+					(reference "C42")
 					(unit 1)
 				)
 			)
@@ -21805,7 +21805,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38ac7974-ab95-48fe-8c21-e7f37fbdbd41")
-		(property "Reference" "C?"
+		(property "Reference" "C40"
 			(at 279.4 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21868,7 +21868,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "C?")
+					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -23605,7 +23605,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "750c2270-a428-4827-ba5f-95aedbe1eae2")
-		(property "Reference" "C?"
+		(property "Reference" "C37"
 			(at 233.68 196.85 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23668,7 +23668,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "C?")
+					(reference "C37")
 					(unit 1)
 				)
 			)
@@ -24587,7 +24587,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8226e462-41f0-4b89-9f5e-6c406d61dea6")
-		(property "Reference" "C?"
+		(property "Reference" "C39"
 			(at 278.13 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24650,7 +24650,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "C?")
+					(reference "C39")
 					(unit 1)
 				)
 			)
@@ -25073,7 +25073,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a6cc35b-6315-467b-beaa-cd9908ff0335")
-		(property "Reference" "C?"
+		(property "Reference" "C36"
 			(at 232.41 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25136,7 +25136,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "C?")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -25153,7 +25153,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91f95757-4e34-4068-bef3-805419c78108")
-		(property "Reference" "C?"
+		(property "Reference" "C38"
 			(at 278.13 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25216,7 +25216,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "C?")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -25589,7 +25589,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ad71e0c-4609-4aa3-9be0-93a7d7af6364")
-		(property "Reference" "C?"
+		(property "Reference" "C35"
 			(at 232.41 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25652,7 +25652,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "C?")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -25908,7 +25908,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a5fd7e76-64e1-47fc-bd0f-120fc2fffe15")
-		(property "Reference" "U18_C?"
+		(property "Reference" "U18_C2"
 			(at 209.55 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25971,7 +25971,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "U18_C?")
+					(reference "U18_C2")
 					(unit 1)
 				)
 			)
@@ -27931,7 +27931,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e44ce6aa-3ac2-4e72-b281-ae135ecb147b")
-		(property "Reference" "C?"
+		(property "Reference" "C45"
 			(at 287.02 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27994,7 +27994,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "C?")
+					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -28091,7 +28091,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea8fd4e9-423d-4f95-8651-d18ff23a7cc7")
-		(property "Reference" "U18_C?"
+		(property "Reference" "U18_C4"
 			(at 224.79 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28154,7 +28154,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "U18_C?")
+					(reference "U18_C4")
 					(unit 1)
 				)
 			)
@@ -28171,7 +28171,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ead99f06-13c4-455c-b414-00b0f7ca99ab")
-		(property "Reference" "C?"
+		(property "Reference" "C43"
 			(at 283.21 215.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28234,7 +28234,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "C?")
+					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -28252,7 +28252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ee3c35db-1fd8-4558-a7f4-d849e1978160")
-		(property "Reference" "U18_C?"
+		(property "Reference" "U18_C3"
 			(at 217.17 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28315,7 +28315,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "U18_C?")
+					(reference "U18_C3")
 					(unit 1)
 				)
 			)
@@ -28568,7 +28568,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f6901638-8ec9-42b4-8dc6-fca81510714f")
-		(property "Reference" "C?"
+		(property "Reference" "C44"
 			(at 287.02 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28631,7 +28631,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "C?")
+					(reference "C44")
 					(unit 1)
 				)
 			)
@@ -28885,7 +28885,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ffc38392-02ef-4ea3-8989-68acc1df2d32")
-		(property "Reference" "C?"
+		(property "Reference" "C46"
 			(at 288.29 201.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28948,7 +28948,7 @@
 		(instances
 			(project "Orion68"
 				(path "/c7ab032b-c937-44de-ab42-c91dee57f0a8/9ea1fc6c-f3d0-4278-b5d2-ecc48a15664e"
-					(reference "C?")
+					(reference "C46")
 					(unit 1)
 				)
 			)
