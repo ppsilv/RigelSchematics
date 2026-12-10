@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "rigel_footprints") (type "KiCad") (uri "/home/pdsilva/kicadLibs/rigel_footprints.pretty") (options "") (descr ""))
+)
